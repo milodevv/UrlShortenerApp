@@ -47,7 +47,10 @@ const Main = () => {
                             style={{ width: '300px', color: '#E5E7EB' }}/>
                         <button type="submit">Acortar</button>
                     </form>
-                    {shortUrl && <p>URL corta: <strong>{shortUrl}</strong></p>}
+                    <div className="container-url">
+                        
+                        {shortUrl && <p>URL corta: <strong>{shortUrl}</strong></p>}
+                    </div>
 
                     <hr/>
 
@@ -61,7 +64,9 @@ const Main = () => {
                             style={{ width: '300px' }}/>
                         <button type="submit">Obtener URL original</button>
                     </form>
-                    {originalUrl && <p>URL original: <strong>{originalUrl}</strong></p>}
+                    <div className="container-url">
+                        {originalUrl && <p>URL original: <strong>{originalUrl}</strong></p>}
+                    </div>
                 </div>
             </section>
         </div>
